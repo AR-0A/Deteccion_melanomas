@@ -1,0 +1,13 @@
+torch
+torchvision
+opencv-python-headless
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+tqdm
+streamlit
+pillow
+numpy
+scipy
+pytest

@@ -1,0 +1,41 @@
+{
+    "confusion_matrix": [
+        [
+            938,
+            62
+        ],
+        [
+            78,
+            922
+        ]
+    ],
+    "classification_report": {
+        "Benign": {
+            "precision": 0.9232283464566929,
+            "recall": 0.938,
+            "f1-score": 0.9305555555555556,
+            "support": 1000.0
+        },
+        "Malignant": {
+            "precision": 0.9369918699186992,
+            "recall": 0.922,
+            "f1-score": 0.9294354838709677,
+            "support": 1000.0
+        },
+        "accuracy": 0.93,
+        "macro avg": {
+            "precision": 0.9301101081876961,
+            "recall": 0.9299999999999999,
+            "f1-score": 0.9299955197132617,
+            "support": 2000.0
+        },
+        "weighted avg": {
+            "precision": 0.9301101081876961,
+            "recall": 0.93,
+            "f1-score": 0.9299955197132618,
+            "support": 2000.0
+        }
+    },
+    "sensitivity": 0.922,
+    "specificity": 0.938
+}
